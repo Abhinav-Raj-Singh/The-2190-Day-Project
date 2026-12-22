@@ -1,0 +1,42 @@
+// Problem-1(method-2)
+// Codeforces-1856/B
+
+
+#include <bits/stdc++.h>
+using namespace std;
+
+void solve(){
+    int n;
+    cin >> n;
+
+    long long min = 0;
+    long long sum = 0;
+    for(int i = 0 ; i < n ; i++){
+        int a;
+        cin >> a;
+        sum += a;
+        min += (a == 1 ? 2 : 1);
+    }
+
+    if((min <= sum) && n!=1){
+        cout << "YES" << '\n';
+    }
+    else{
+        cout << "NO" << '\n';
+
+    }
+}
+
+int main(){
+
+    ios_base::sync_with_stdio(0);cin.tie(0);
+
+    int t;
+    cin >> t;
+
+    while(t--){
+        solve();
+    }
+
+    return 0;
+}
