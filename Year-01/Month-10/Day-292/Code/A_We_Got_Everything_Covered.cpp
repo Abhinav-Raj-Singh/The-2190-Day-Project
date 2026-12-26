@@ -1,0 +1,27 @@
+// Problem-1(method-3)
+// Codeforces-1925/A
+
+#include <bits/stdc++.h>
+using namespace std;
+
+void solve(){
+    int n,k;
+    cin >> n >> k;
+    for(int i = 0 ;i < n*k ;i++){
+        cout << (char ('a' + (i%k)));
+    }
+    cout << '\n';
+}
+
+int main(){
+
+    ios_base::sync_with_stdio(0);cin.tie(0);
+    int t;
+    cin >> t;
+
+    while(t--){
+        solve();
+    }
+
+    return 0;
+}
