@@ -1,0 +1,1 @@
+1.  When a operation only changes prefix (left side) and keep suffix (right side) untouched then start building that array from right to left side by breaking it into basic independent blocks.
